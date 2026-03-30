@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LuxeHome</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔝 NAVBAR -->
+<header class="navbar">
+  <h1 class="logo">LuxeHome</h1>
+
+  <div class="search-box">
+  <input type="text" id="search" placeholder="Search for sofas, beds, chairs...">
+  <span class="search-icon">🔍</span>
+</div>
+<div class="offer">
+  🔥 Sale
+</div>
+<div class="wishlist">
+  ❤️ <span id="wishCount">0</span>
+</div>
+  <select id="filter">
+    <option value="all">All</option>
+    <option value="sofa">Sofa</option>
+    <option value="table">Table</option>
+    <option value="bed">Bed</option>
+    <option value="chair">Chair</option>
+  </select>
+
+  <div class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="count">0</span>
+  </div>
+  <div class="user">
+  👤 Login
+</div>
+</header>
+
+<!-- 🛒 CART DROPDOWN -->
+<div id="cartBox" class="cart-box hidden">
+  <h3>Your Cart</h3>
+  <div id="cart"></div>
+  <h4 id="total">Total: ₹0</h4>
+</div>
+
+<!-- 🌄 HERO BANNER -->
+<section class="hero">
+  <div class="hero-content">
+    <h2>Discover Premium Furniture</h2>
+    <p>Make your home stylish & modern</p>
+    <button onclick="window.scrollTo(0,600)">Shop Now</button>
+  </div>
+</section>
+
+<!-- 🛍️ PRODUCTS -->
+<section class="products-section">
+  <h2>Trending Furniture</h2>
+  <div id="products" class="products"></div>
+</section>
+<!-- POPUP -->
+
+</div>
+<!-- ✅ LINK JS HERE -->
+<script src="script.js"></script>
+</body>
+</html>
